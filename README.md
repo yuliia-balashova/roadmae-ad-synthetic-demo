@@ -1,5 +1,8 @@
 # RoadMAE-AD Synthetic Demo
 
+Archived release: **v1.0.0**  
+DOI: [10.5281/zenodo.25832354](https://doi.org/10.5281/zenodo.25832354)
+
 Run applicability-gated, self-supervised surface-geometry screening on entirely
 procedural local patches. The package demonstrates input quality checks, a
 512-point representation, masked Transformer learning and three-component

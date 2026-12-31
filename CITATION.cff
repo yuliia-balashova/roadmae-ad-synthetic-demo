@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite the archived release of this software when using this demonstration."
+type: software
+title: "RoadMAE-AD Synthetic Demo"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Balashov
+    given-names: Andrii
+  - family-names: Ponomarova
+    given-names: Olena
+  - family-names: Balashova
+    given-names: Yuliia
+    orcid: "https://orcid.org/0000-0002-2286-9263"
+  - family-names: Demianenko
+    given-names: Viktor
+  - family-names: Trehub
+    given-names: Oleksandr
+abstract: >-
+  A self-contained demonstration of applicability-gated RoadMAE-AD on
+  procedurally generated local surface patches. It includes quality gates,
+  512-point representations, masked self-supervised learning, three-component
+  anomaly scoring, held-out synthetic groups, and six paired 5-mm perturbations.
+  The generated cases are artificial and do not reproduce the manuscript's
+  historical field-data results. No measured clouds or absolute road coordinates
+  are distributed.
+keywords:
+  - pavement geometry
+  - self-supervised learning
+  - anomaly detection
+  - synthetic surfaces
+  - reproducibility
+

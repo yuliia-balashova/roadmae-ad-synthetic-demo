@@ -3,6 +3,9 @@ message: "Please cite the archived release of this software when using this demo
 type: software
 title: "RoadMAE-AD Synthetic Demo"
 version: 1.0.0
+doi: "10.5281/zenodo.25832354"
+date-released: "2026-12-31"
+repository-code: "https://github.com/yuliia-balashova/roadmae-ad-synthetic-demo"
 license: MIT
 authors:
   - family-names: Balashov

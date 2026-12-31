@@ -1,0 +1,12 @@
+{
+  "description": "Recorded defaults for the demo CLI; override using the corresponding command-line flags.",
+  "backend": "numpy",
+  "groups": 4,
+  "patches_per_group": 24,
+  "dense_points": 1024,
+  "epochs": 20,
+  "data_seed": 2026,
+  "model_seed": 42,
+  "amplitude_mm": 5.0,
+  "numerical_threads": 1
+}

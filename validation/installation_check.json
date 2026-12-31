@@ -1,0 +1,13 @@
+{
+  "installed_wheel_executed": true,
+  "wheel_sha256": "0027cea55e0e8d99129d6c74cd7bc901fb2e2caa28ba73ff3b613cc0eff95d03",
+  "installed_import_verified": true,
+  "source_vs_installed_deterministic_files_identical": 21,
+  "lof_jobs": 1,
+  "nonfatal_environment_warning": "joblib could not detect physical core count in container; fell back to logical count. Scores match reference exactly.",
+  "virtual_environment_dependencies": "pinned existing dependencies shared with system-site-packages; no fresh network installation",
+  "unit_tests_passed": 12,
+  "unit_tests_skipped": 1,
+  "skipped_reason": "PyTorch unavailable; optional cross-backend runtime check pending",
+  "release_contains_measured_clouds": false
+}

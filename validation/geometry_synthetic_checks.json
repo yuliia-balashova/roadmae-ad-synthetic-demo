@@ -1,0 +1,58 @@
+{
+  "patches": 96,
+  "qa_passed": 96,
+  "qa_examples": {
+    "clean_surface": {
+      "point_count": 1024,
+      "density_m2": 128.0,
+      "eligible": true,
+      "qa_pass": true,
+      "mad_mm": 1.0761511635541385,
+      "range_mm": 5.29735907355917,
+      "rms_mm": 1.6154544783971656,
+      "qa_fit_point_count": 1024,
+      "reason": "pass"
+    },
+    "insufficient_support": {
+      "point_count": 384,
+      "density_m2": 48.0,
+      "eligible": false,
+      "qa_pass": false,
+      "mad_mm": null,
+      "range_mm": null,
+      "rms_mm": null,
+      "qa_fit_point_count": 0,
+      "reason": "insufficient_point_count"
+    },
+    "high_mad": {
+      "point_count": 1024,
+      "density_m2": 128.0,
+      "eligible": true,
+      "qa_pass": false,
+      "mad_mm": 33.98552307707056,
+      "range_mm": 100.86424337559535,
+      "rms_mm": 35.04668197425682,
+      "qa_fit_point_count": 1024,
+      "reason": "mad"
+    },
+    "wide_residual_range": {
+      "point_count": 1024,
+      "density_m2": 128.0,
+      "eligible": true,
+      "qa_pass": false,
+      "mad_mm": 2.4530749411305663,
+      "range_mm": 180.6434778722708,
+      "rms_mm": 44.16970263348212,
+      "qa_fit_point_count": 1024,
+      "reason": "range"
+    }
+  },
+  "source_equivalence": {
+    "sampler": 8,
+    "features": 8,
+    "tokenizer": 96,
+    "injections": 24,
+    "all_bitwise_identical": true
+  },
+  "repeat_dataset_bitwise_identical": true
+}

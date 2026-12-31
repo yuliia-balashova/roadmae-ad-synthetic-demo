@@ -1,0 +1,5 @@
+example,point_count,density_m2,eligible,qa_pass,mad_mm,range_mm,rms_mm,qa_fit_point_count,reason
+clean_surface,1024,128.0,True,True,1.0761511635541385,5.29735907355917,1.6154544783971656,1024,pass
+insufficient_support,384,48.0,False,False,,,,0,insufficient_point_count
+high_mad,1024,128.0,True,False,33.98552307707056,100.86424337559535,35.04668197425682,1024,mad
+wide_residual_range,1024,128.0,True,False,2.4530749411305663,180.6434778722708,44.16970263348212,1024,range

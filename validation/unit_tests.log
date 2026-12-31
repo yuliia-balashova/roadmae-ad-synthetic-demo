@@ -1,0 +1,18 @@
+test_gate_independent_failure_modes_and_tilt_invariance (test_pipeline.GeometryTests.test_gate_independent_failure_modes_and_tilt_invariance) ... ok
+test_injections_preserve_xy_and_discrete_peak (test_pipeline.GeometryTests.test_injections_preserve_xy_and_discrete_peak) ... ok
+test_invalid_input_rejected (test_pipeline.GeometryTests.test_invalid_input_rejected) ... ok
+test_procedural_repeat_and_local_bounds (test_pipeline.GeometryTests.test_procedural_repeat_and_local_bounds) ... ok
+test_token_units_and_empty_cell (test_pipeline.GeometryTests.test_token_units_and_empty_cell) ... ok
+test_perfect_and_tied_metrics_and_pair_integrity (test_pipeline.MetricTests.test_perfect_and_tied_metrics_and_pair_integrity) ... ok
+test_clone_initialization_and_shared_mask_behavior (test_pipeline.ModelTests.test_clone_initialization_and_shared_mask_behavior) ... ok
+test_loss_gradient_by_independent_finite_differences (test_pipeline.ModelTests.test_loss_gradient_by_independent_finite_differences) ... ok
+test_reference_standardization (test_pipeline.ModelTests.test_reference_standardization) ... ok
+test_saved_bundle_replays_scores_and_refuses_overwrite (test_pipeline.ModelTests.test_saved_bundle_replays_scores_and_refuses_overwrite) ... ok
+test_seeded_training_is_repeatable (test_pipeline.ModelTests.test_seeded_training_is_repeatable) ... ok
+test_training_references_exclude_self_and_do_not_mutate (test_pipeline.ModelTests.test_training_references_exclude_self_and_do_not_mutate) ... ok
+test_identical_weights_forward_loss_and_gradients (test_pipeline.TorchParityTests.test_identical_weights_forward_loss_and_gradients) ... skipped 'PyTorch is not installed'
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.119s
+
+OK (skipped=1)
